@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=200&section=header&text=Pujitha%20Kukkala&fontColor=ffffff&fontSize=48&fontAlignY=38&animation=fadeIn" width="100%" alt="Pujitha Kukkala" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&duration=3000&pause=800&color=2F81F7&center=true&vCenter=true&width=800&height=70&lines=%F0%9F%A4%96+AI+Developer;%F0%9F%90%8D+Full-Stack+Python+Developer;%F0%9F%A7%A0+Multi-Agent+Systems+Builder;%F0%9F%94%8D+RAG+Pipeline+Developer" alt="AI Developer and Full-Stack Python Developer" />
+<h3>AI Developer &nbsp;|&nbsp; Full-Stack Python Developer</h3>
 
 **Open to AI, Python and Full-Stack Developer roles**
 
